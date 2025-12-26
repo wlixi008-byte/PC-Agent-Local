@@ -1,0 +1,15 @@
+# Windows API 操作
+pywin32
+
+# 音量控制
+pycaw
+comtypes
+
+# API 交互
+requests
+
+# 其他
+pip
+setuptools
+psutil
+opencv-python

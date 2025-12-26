@@ -1,0 +1,24 @@
+# Windows API 操作
+pywin32
+
+# 音量控制
+pycaw
+comtypes
+
+# API 交互
+requests
+
+# 系统管理
+psutil
+
+# 图像处理
+opencv-python
+
+# 截图功能（可选，但推荐）
+mss
+Pillow
+
+# 通知功能（可选）
+win10toast
+
+# 注意：pip 和 setuptools 是 Python 内置工具，不需要在 requirements.txt 中列出
