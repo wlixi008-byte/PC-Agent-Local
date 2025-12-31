@@ -21,4 +21,9 @@ Pillow
 # 通知功能（可选）
 win10toast
 
+# FunctionGemma 本地模型支持
+torch>=2.0.0
+transformers>=4.57.0
+accelerate
+
 # 注意：pip 和 setuptools 是 Python 内置工具，不需要在 requirements.txt 中列出
